@@ -1,0 +1,40 @@
+# Ignore OS and IDE files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Ignore PrestaShop cache, logs, and temporary files
+/var/cache/
+/var/logs/
+/app/cache/
+/app/logs/
+/vendor/
+/upload/
+/download/
+/img/tmp/
+/themes/*/cache/
+/modules/*/cache/
+/translations/
+
+/config/xml/
+/config/settings.inc.php
+
+# Ignore Composer and npm dependencies
+/node_modules/
+/vendor/
+
+# Ignore backup and export files
+/admin*/backups/
+/export/
+/import/
+
+# Ignore database dumps
+*.sql
+*.sql.gz
+
+# Ignore environment files
+.env
+.env.local
